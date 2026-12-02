@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.DS_Store
+# keep the Power BI file but not its cache
+*.pbix.bak
